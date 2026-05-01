@@ -1,0 +1,320 @@
+name,country_code,position,birth_date,fifa_rating,international_caps,international_goals,club,height_cm,weight_kg,foot
+Kylian Mbappé,FR,FWD,1998-12-20,92,87,44,Paris Saint-Germain,178,73,right
+Erling Haaland,NO,FWD,2000-07-21,91,45,33,Manchester City,194,88,left
+Vinícius Júnior,BR,FWD,2000-07-12,91,47,14,Real Madrid,176,73,left
+Rodrygo Goes,BR,FWD,2000-01-09,88,27,6,Real Madrid,173,68,left
+Jude Bellingham,ENG,MID,2003-06-17,87,15,1,Real Madrid,189,87,left
+Kevin De Bruyne,BE,MID,1991-06-28,91,108,20,Manchester City,181,76,right
+Karim Benzema,FR,FWD,1987-12-19,89,97,36,Al-Ittihad,185,79,left
+Gavi,ES,MID,2004-08-05,86,11,0,Barcelona,173,70,left
+Pedri González,ES,MID,2002-11-25,88,34,3,Barcelona,174,65,left
+Kai Havertz,DE,MID,2001-06-11,87,28,6,Arsenal,189,89,right
+Declan Rice,ENG,MID,2001-01-14,86,42,1,Arsenal,185,82,right
+Juan Foyth,AR,DEF,1998-01-10,84,18,0,Villarreal,184,80,right
+Alejandro Garnacho,AR,FWD,2004-07-01,82,8,2,Manchester United,180,75,left
+Enzo Fernández,AR,MID,2001-01-17,86,35,1,Chelsea,180,75,right
+Giovani Lo Celso,AR,MID,1996-04-09,86,64,8,Tottenham Hotspur,180,77,left
+Alejandro Balde,ES,DEF,2003-07-08,82,3,0,Barcelona,182,76,left
+Alejandro Grimaldo,ES,MID,1990-08-09,86,6,0,Bayer Leverkusen,183,74,left
+Sergi Roberto,ES,DEF,1992-02-07,82,16,1,Barcelona,183,80,right
+Alexis Saelemaekers,BE,FWD,2000-01-27,82,12,1,AS Roma,182,76,right
+Álex Bah,DK,DEF,1997-04-28,81,8,0,Benfica,190,87,right
+Pierre-Emile Hojbjerg,DK,MID,1995-08-05,85,50,4,Tottenham Hotspur,185,84,right
+Atalanta Gómez,COL,FWD,2001-10-18,81,15,3,Atlético Madrid,180,72,right
+João Félix,PT,FWD,1999-11-10,86,28,6,Benfica,189,82,left
+Enzo Ramsay,UR,DEF,2002-09-02,80,2,0,Liverpool,182,78,right
+Sergio Reguilón,ES,DEF,1996-12-16,82,8,0,Tottenham Hotspur,180,75,left
+Nacho Fernández,ES,DEF,1990-01-18,83,9,0,Real Madrid,183,82,right
+Matteo Guendouzi,FR,MID,1999-10-14,84,12,0,Olympique de Marseille,187,85,right
+Eduardo Camavinga,FR,MID,2002-11-10,82,25,1,Real Madrid,182,76,left
+Aurélien Tchouaméni,FR,MID,2000-01-27,84,20,0,Real Madrid,188,83,right
+Ousmane Dembélé,FR,FWD,1994-05-15,86,37,6,Paris Saint-Germain,178,73,right
+Sane Leroy,DE,FWD,1996-01-11,87,31,10,Bayern Munich,182,77,left
+Florian Wirtz,DE,FWD,2003-05-03,86,9,3,Bayer Leverkusen,181,75,left
+Jamal Musiala,DE,MID,2003-02-26,86,12,3,Bayern Munich,183,76,left
+Antonio Rudiger,DE,DEF,1990-11-03,84,75,2,Real Madrid,191,92,right
+Manuel Neuer,DE,GK,1986-03-27,84,120,0,Bayern Munich,193,92,right
+Thomas Müller,DE,MID,1989-09-13,86,131,40,Bayern Munich,183,76,right
+Serge Gnabry,DE,FWD,1995-10-14,85,42,18,Bayern Munich,180,76,right
+Joshua Kimmich,DE,MID,1995-12-13,87,72,9,Bayern Munich,176,73,right
+Marc-André ter Stegen,ES,GK,1992-04-30,89,7,0,Barcelona,187,88,right
+Ferran Torres,ES,FWD,2000-02-29,85,40,8,Barcelona,184,78,right
+Jordi Alba,ES,DEF,1989-03-21,81,122,9,Barcelona,173,70,left
+Álvaro Morata,ES,FWD,1992-10-23,84,72,31,Atlético Madrid,188,84,right
+Iñigo Martínez,ES,DEF,1990-05-09,83,11,0,Athletic Bilbao,192,88,right
+Óscar de Marcos,ES,DEF,1989-12-10,80,26,0,Athletic Bilbao,186,80,right
+Inaki Williams,ES,FWD,1994-06-15,83,12,1,Athletic Bilbao,187,82,right
+Nicolás Tagliafico,AR,DEF,1992-08-31,83,49,0,Olympique de Marseille,180,75,left
+Gonzalo Montiel,AR,DEF,1996-01-10,83,28,0,Sevilla,180,77,right
+Cristian Romero,AR,DEF,1998-02-27,86,37,2,Tottenham Hotspur,188,86,right
+Ángel Di María,AR,FWD,1986-02-14,82,124,22,Benfica,180,72,right
+Julián Álvarez,AR,FWD,2000-01-31,85,22,8,Manchester City,178,75,right
+Alexis Mac Allister,AR,MID,1998-12-10,84,27,2,Liverpool,181,73,right
+Leandro Paredes,AR,MID,1994-06-29,83,45,1,Juventus,183,80,right
+Rodrigo De Paul,AR,MID,1996-09-24,84,45,4,Atlético Madrid,179,71,right
+Nicolás Otamendi,AR,DEF,1988-02-12,81,66,1,Boca Juniors,183,84,right
+Franco Armani,AR,GK,1986-10-16,81,48,0,River Plate,187,88,right
+Maximiliano Araújo,AR,DEF,1998-10-10,80,1,0,Brighton and Hove Albion,179,74,right
+Lisandro Martínez,AR,DEF,1998-01-18,86,32,1,Manchester United,178,75,left
+Lucas Martínez Quarta,AR,DEF,1998-05-22,83,15,0,Fiorentina,188,82,right
+Paulo Dybala,AR,FWD,1993-11-15,86,41,16,AS Roma,177,74,left
+Sergiño Dest,US,FWD,2000-11-03,82,24,2,FC Barcelona,174,70,left
+Weston McKennie,US,MID,1998-08-28,81,48,6,Juventus,183,76,right
+Folarin Balogun,ENG,FWD,1998-07-09,85,19,5,Arsenal,187,83,right
+Bukayo Saka,ENG,FWD,2001-09-05,86,23,10,Arsenal,178,73,left
+Mason Mount,ENG,MID,1999-01-10,84,31,4,Manchester United,180,76,left
+Phil Foden,ENG,FWD,2000-05-19,88,32,9,Manchester City,180,73,left
+James Maddison,ENG,MID,1996-11-23,84,9,0,Tottenham Hotspur,184,76,right
+Murillo,BR,DEF,1999-08-12,83,5,0,Nottingham Forest,195,88,right
+Marquinhos,BR,DEF,1994-05-14,87,67,1,Paris Saint-Germain,183,75,right
+Thiago Silva,BR,DEF,1986-09-22,83,111,7,Fluminense,181,79,right
+Gabriel Jesus,BR,FWD,1997-04-03,84,51,19,Arsenal,176,75,right
+Antony,BR,FWD,2000-02-24,84,13,3,Manchester United,178,73,left
+Vinicius da Silva,BR,MID,1994-07-13,83,27,0,Tottenham Hotspur,176,72,left
+Fred,BR,MID,1993-08-05,82,80,8,Manchester United,183,82,right
+Casemiro,BR,MID,1992-02-23,88,81,10,Manchester United,184,84,right
+Bruno Guimarães,BR,MID,1997-11-16,86,47,4,Newcastle United,181,73,left
+Ronaldinho,BR,FWD,1980-03-21,75,97,33,Retired,180,75,left
+Neymar Junior,BR,FWD,1992-02-05,86,133,79,Al-Hilal,175,71,left
+Endrick Felipe,BR,FWD,2006-07-21,82,3,1,Palmeiras,174,71,left
+Bernd Leno,DE,GK,1992-03-04,82,17,0,Fulham,188,90,right
+Jérôme Boateng,DE,DEF,1988-09-03,81,76,2,Union Berlin,193,92,right
+Ilkay Gündoğan,DE,MID,1990-10-24,86,82,21,Manchester City,180,76,right
+Timo Werner,DE,FWD,1996-03-06,82,40,11,RB Leipzig,181,76,left
+Serge Gnabry,DE,FWD,1995-10-14,85,42,18,Bayern Munich,180,76,right
+Benjamin Pavard,FR,DEF,1996-03-05,85,26,1,Bayern Munich,186,84,right
+Raphaël Varane,FR,DEF,1993-04-10,86,93,10,Manchester United,191,85,right
+Kingsley Coman,FR,FWD,1996-06-13,86,28,9,Bayern Munich,179,74,left
+Dayot Upamecano,FR,DEF,1998-10-27,84,33,2,Bayern Munich,186,81,right
+Lucas Hernández,FR,DEF,1996-04-14,85,39,2,Bayern Munich,184,80,left
+Jules Koundé,FR,DEF,2000-11-05,85,24,1,Barcelona,180,74,right
+João Cancelo,PT,DEF,1994-05-27,86,65,3,Manchester City,182,77,left
+Diogo Dalot,PT,DEF,1999-03-18,82,20,1,Manchester United,184,78,right
+Rúben Dias,PT,DEF,1997-05-14,86,38,0,Manchester City,187,84,right
+Gonçalo Ramos,PT,FWD,2001-10-10,84,8,3,Paris Saint-Germain,187,82,right
+Miguel Neves,PT,GK,1995-11-17,81,0,0,Vitória Guimarães,188,88,right
+Patrice Evra,FR,DEF,1981-05-15,78,112,5,Retired,178,75,left
+Eden Hazard,BE,FWD,1991-01-07,84,125,32,Real Madrid,175,74,right
+Romelu Lukaku,BE,FWD,1993-05-13,87,102,68,Internazionale,196,102,right
+Toby Alderweireld,BE,DEF,1985-03-02,82,120,7,Retired,190,92,right
+Thibaut Courtois,BE,GK,1992-05-11,89,50,0,Real Madrid,198,99,right
+Youri Tielemans,BE,MID,1997-05-07,85,71,13,Aston Villa,181,74,right
+Marten de Roon,NL,MID,1990-03-29,83,77,2,Atalanta,186,83,right
+Davy Klaassen,NL,MID,1991-07-21,82,78,16,Ajax,181,77,right
+Sergiño Dest,NL,FWD,2000-11-03,82,24,2,FC Barcelona,174,70,left
+Ryan Gravenberch,NL,MID,2002-08-16,81,6,0,Liverpool,189,87,left
+Jeremiah St. Juste,NL,DEF,1999-10-07,82,13,0,AS Roma,187,86,right
+Stefan de Vrij,NL,DEF,1992-11-05,85,71,6,Internazionale,188,85,right
+Nathan Aké,NL,DEF,1995-10-18,83,31,1,Manchester City,181,77,left
+Virgil van Dijk,NL,DEF,1991-07-08,87,71,5,Liverpool,193,92,right
+Georginio Wijnaldum,NL,MID,1990-11-11,83,87,18,PSV Eindhoven,175,71,left
+Memphis Depay,NL,FWD,1994-02-13,83,96,42,Atlético Madrid,177,78,right
+Matthijs de Ligt,NL,DEF,1999-08-12,85,30,1,Manchester United,189,89,right
+Frenkie de Jong,NL,MID,1997-05-12,87,45,3,Barcelona,180,74,left
+Giorgio Chiellini,IT,DEF,1984-08-03,82,117,8,Retired,186,86,right
+Gianluigi Donnarumma,IT,GK,1999-02-25,89,31,0,Paris Saint-Germain,196,98,right
+Leonardo Bonucci,IT,DEF,1987-05-01,82,104,8,Union Berlin,190,88,right
+Matteo Darmian,IT,DEF,1989-12-02,81,51,1,Internazionale,184,78,right
+Alessandro Bastoni,IT,DEF,2000-12-13,86,19,0,Internazionale,189,87,right
+Niccolò Barella,IT,MID,1997-11-05,85,49,3,Internazionale,182,76,right
+Marco Verratti,IT,MID,1992-11-05,87,88,7,Paris Saint-Germain,180,68,right
+Jorginho,IT,MID,1991-12-20,82,61,0,Arsenal,177,70,right
+Manuel Locatelli,IT,MID,1998-01-08,82,24,1,Juventus,180,74,right
+Federico Chiesa,IT,FWD,1997-10-25,84,38,5,Juventus,178,75,left
+Gianluca Scamacca,IT,FWD,2001-01-01,83,19,5,Atalanta,196,87,right
+Lautaro Martínez,AR,FWD,1998-08-22,87,56,21,Internazionale,179,76,right
+Lionel Messi,AR,FWD,1987-06-24,93,180,106,Inter Miami CF,170,67,left
+Gonzalo Higuaín,AR,FWD,1987-12-10,81,75,34,Released,185,84,right
+Roberto Pereyra,AR,MID,1990-12-07,81,32,0,Udinese,178,71,right
+Lucas Ocampos,AR,FWD,1994-07-10,81,18,1,Sevilla,181,76,right
+Nicolás González,AR,FWD,1998-04-09,84,17,3,Juventus,182,76,left
+Gianluca Bentaleb,AR,MID,1996-02-17,80,2,0,Schalke 04,182,72,right
+Facundo Buonanotte,AR,FWD,2004-05-15,78,0,0,Brighton and Hove Albion,170,62,left
+Thiago Almada,AR,MID,2001-04-26,83,8,1,Olympique Lyonnais,180,72,left
+Alejandro Grimaldo,ES,MID,1990-08-09,86,6,0,Bayer Leverkusen,183,74,left
+Gavi,ES,MID,2004-08-05,86,11,0,Barcelona,173,70,left
+Pedri,ES,MID,2002-11-25,88,34,3,Barcelona,174,65,left
+Ferran Torres,ES,FWD,2000-02-29,85,40,8,Barcelona,184,78,right
+Alejandro Balde,ES,DEF,2003-07-08,82,3,0,Barcelona,182,76,left
+Robert Lewandowski,PL,FWD,1988-08-21,89,85,76,Barcelona,184,81,right
+Olivier Giroud,FR,FWD,1986-12-30,80,120,49,AC Milan,192,91,left
+Antoine Griezmann,FR,FWD,1991-03-21,85,137,44,Atlético Madrid,176,72,left
+Moussa Dembélé,FR,FWD,1996-07-16,83,4,2,Olympique Lyonnais,186,82,left
+Mickaël Maignan,FR,GK,1992-07-03,88,14,0,AC Milan,189,92,right
+Presnel Kimpembe,FR,DEF,1995-08-13,84,51,1,Paris Saint-Germain,180,75,left
+Kurt Zouma,FR,DEF,1994-12-27,84,52,1,Al-Orobah,187,86,right
+Pierre Kalulu,FR,DEF,2000-06-05,82,4,0,AC Milan,186,82,right
+Wissam Ben Yedder,FR,FWD,1990-06-11,82,61,17,AS Monaco,183,77,right
+Sadio Mané,SN,FWD,1992-04-10,85,155,41,Al-Nassr,175,69,left
+Romain Faivre,FR,MID,1998-10-05,81,3,0,Brest,183,77,right
+Marcus Rashford,ENG,FWD,1997-10-31,84,68,30,Manchester United,180,78,left
+Harry Kane,ENG,FWD,1993-07-28,89,105,63,Bayern Munich,188,89,right
+Kyle Walker,ENG,DEF,1990-05-28,85,94,5,Manchester City,188,84,right
+Luke Shaw,ENG,DEF,1995-07-12,82,32,0,Manchester United,180,72,left
+Harry Maguire,ENG,DEF,1993-03-05,82,67,2,Manchester United,194,92,right
+Antony Elanga,ENG,FWD,2002-02-09,80,5,0,Manchester United,177,72,right
+Reece James,ENG,DEF,2001-12-08,84,10,1,Chelsea,179,73,right
+Aaron Wan-Bissaka,ENG,DEF,1997-11-26,80,8,0,Manchester United,183,80,right
+Trent Alexander-Arnold,ENG,DEF,1998-10-07,86,35,1,Liverpool,184,81,right
+Jadon Sancho,ENG,FWD,2000-03-25,84,32,8,Manchester United,180,76,left
+Conor Coady,ENG,DEF,1993-02-25,80,16,0,Everton,183,86,right
+James Trafford,ENG,GK,1999-03-13,81,0,0,Burnley,188,92,right
+Édouard Mendy,SN,GK,1992-03-01,87,29,0,Al-Ahli,187,90,right
+Cheikh Kouyaté,SN,MID,1989-12-24,80,27,1,Notts County,186,84,right
+Idrissa Gueye,SN,MID,1992-10-26,84,103,2,Everton,180,76,right
+Sadio Mané,SN,FWD,1992-04-10,85,155,41,Al-Nassr,175,69,left
+Aliou Cissé,SN,MID,1976-11-03,70,61,0,Retired,180,80,right
+João Félix,PT,FWD,1999-11-10,86,28,6,Benfica,189,82,left
+Cristiano Ronaldo,PT,FWD,1985-02-05,87,210,140,Al-Nassr,187,84,right
+Bruno Fernandes,PT,MID,1994-09-08,88,73,29,Manchester United,179,75,right
+Pepe,PT,DEF,1983-02-26,81,156,7,Porto,188,88,right
+José Fonte,PT,DEF,1983-12-22,79,49,0,Lille,188,86,right
+Rúben Dias,PT,DEF,1997-05-14,86,38,0,Manchester City,187,84,right
+Diogo Dalot,PT,DEF,1999-03-18,82,20,1,Manchester United,184,78,right
+João Cancelo,PT,DEF,1994-05-27,86,65,3,Manchester City,182,77,left
+Gonçalo Guedes,PT,FWD,1996-11-30,82,34,1,Valencia,184,78,left
+Nélson Semedo,PT,DEF,1993-11-26,81,60,0,Benfica,179,77,right
+Raphaël Guerreiro,PT,DEF,1990-12-22,81,38,1,Borussia Dortmund,180,77,left
+Jota,PT,FWD,1996-12-04,83,40,9,Liverpool,180,76,left
+Paulo Dybala,AR,FWD,1993-11-15,86,41,16,AS Roma,177,74,left
+Matheus Nunes,PT,MID,2002-08-27,83,17,0,Wolverhampton Wanderers,178,75,right
+Moutinho Joao,PT,MID,1986-06-08,81,125,2,Wolverhampton Wanderers,183,70,right
+Conor Coady,ENG,DEF,1993-02-25,80,16,0,Everton,183,86,right
+Mohamed Salah,EG,FWD,1992-06-15,89,60,28,Liverpool,175,71,left
+Romain Saïss,MA,MID,1990-01-26,79,48,3,Besiktas,183,81,left
+Hakim Ziyech,MA,FWD,1990-01-26,83,38,8,Galatasaray,181,74,right
+Noussair Mazraoui,MA,DEF,1997-07-14,83,25,0,Bayern Munich,180,77,right
+Sofyan Amrabat,MA,MID,1996-08-21,81,30,1,Fiorentina,180,76,right
+Abdelhamid Sabiri,MA,MID,1996-11-23,79,15,0,Sampdoria,178,74,right
+Youssef En-Nesyri,MA,FWD,1997-06-01,82,26,5,Sevilla,187,82,right
+Bono,MA,GK,1991-04-01,82,4,0,Sevilla,188,86,right
+Achraf Hakimi,MA,DEF,1998-11-04,86,24,2,Paris Saint-Germain,181,74,right
+Fabrice Ondoa,CM,DEF,1990-07-08,78,2,0,Besiktas,185,82,right
+Allan Nyom,CM,DEF,1989-08-21,77,12,0,Al-Shabab,180,75,right
+Lucas Moura,BR,FWD,1992-08-13,83,42,8,Tottenham Hotspur,180,73,left
+Willian,BR,FWD,1988-08-09,82,76,7,Fulham,175,71,right
+Dani Alves,BR,DEF,1986-05-06,81,126,6,Pumas,186,82,right
+Sergio Busquets,ES,MID,1988-07-16,85,143,16,Inter Miami CF,189,85,right
+Xavi Hernández,ES,MID,1980-01-25,78,133,26,Retired,180,72,right
+Andrés Iniesta,ES,MID,1984-05-11,84,131,24,Vissel Kobe,173,67,left
+David Silva,ES,MID,1986-01-08,82,125,35,Real Sociedad,173,67,right
+Luka Modrić,HR,MID,1985-09-09,87,164,22,Real Madrid,172,70,right
+Ivan Rakitić,HR,MID,1988-03-10,84,106,16,Al Shabab,184,84,right
+Mateo Kovacic,HR,MID,1994-05-06,85,65,7,Manchester City,181,76,left
+Dejan Lovren,HR,DEF,1989-07-05,81,72,8,Zenit Saint Petersburg,188,85,right
+Domagoj Bradaric,HR,DEF,1993-11-21,81,32,1,Lille,182,77,left
+Ivan Periśic,HR,FWD,1989-02-02,82,104,14,Tottenham Hotspur,182,78,left
+Mario Mandžukic,HR,FWD,1986-05-21,81,89,33,Retired,189,88,left
+Josip Stanisic,HR,DEF,2000-09-30,82,0,0,Bayern Munich,186,85,right
+Tino Livramento,HR,DEF,2004-12-06,80,0,0,Newcastle United,180,76,right
+Luis Suárez,UR,FWD,1987-01-24,86,137,68,Gremio,182,81,right
+Edinson Cavani,UR,FWD,1987-02-14,84,136,58,Retired,188,84,right
+Giorgian de Arrascaeta,UR,MID,1995-06-03,84,43,10,Flamengo,180,70,right
+Nahitan Nández,UR,MID,1995-08-21,81,50,5,Boca Juniors,177,72,right
+Martín Campaña,UR,GK,1988-08-22,79,4,0,Sevilla,188,86,right
+José Muñoz,UR,DEF,1989-12-07,78,6,0,Inter Miami CF,182,80,right
+Álvaro González,UR,DEF,1986-05-09,81,3,0,Retired,190,88,right
+Gaston Silva,UR,DEF,1992-02-04,79,0,0,Independiente,178,75,right
+Bruno Fornaroli,UR,FWD,1988-01-16,78,0,0,Al-Rayyan,184,82,right
+Gonzalo Castro,UR,MID,1987-08-04,79,4,0,Released,180,76,right
+Miguel Almirón,PR,MID,1995-02-10,81,24,1,Newcastle United,178,70,right
+Hirving Lozano,MX,FWD,1995-07-30,84,83,18,Napoli,173,65,left
+Raúl Jiménez,MX,FWD,1991-05-05,83,96,27,Benfica,183,82,right
+Memo Ochoa,MX,GK,1986-11-13,82,154,0,Salernitana,185,87,right
+Héctor Moreno,MX,DEF,1988-01-17,79,139,0,Monterrey,185,84,right
+Carlos Vela,MX,FWD,1989-12-01,82,66,11,Los Angeles FC,175,70,left
+Gio dos Santos,MX,MID,1990-05-05,79,19,2,Released,178,70,right
+Tecatito Corona,MX,FWD,1993-06-01,83,58,4,Sevilla,175,67,right
+Edson Álvarez,MX,MID,2001-10-24,84,31,0,Manchester United,189,87,left
+Chucky Lozano,MX,FWD,1998-07-14,82,26,7,Napoli,170,60,left
+Andrés Guardado,MX,MID,1986-02-28,80,176,12,Real Betis,183,78,right
+Oribe Peralta,MX,FWD,1984-09-01,78,113,36,Retired,178,74,right
+Guillermo Ochoa,MX,GK,1985-07-13,76,100,0,Retired,186,88,right
+Sergei Ignashevich,RU,DEF,1979-05-14,74,121,8,Retired,194,96,right
+Igor Akinfeyev,RU,MID,1989-10-02,78,6,0,CSKA Moscow,179,74,right
+Roman Shirokov,RU,MID,1981-09-08,79,102,6,Retired,188,84,right
+Roman Shuprikov,RU,DEF,1996-07-21,76,0,0,Lokomotiv Moscow,189,88,right
+Igor Leclercq,RU,FWD,1990-01-27,75,0,0,Released,185,82,right
+Mason Greenwood,ENG,FWD,2001-10-01,80,1,0,Getafe,180,73,left
+Callum Hudson-Odoi,ENG,FWD,2000-11-02,80,15,3,Bayer Leverkusen,180,75,left
+Conor Gallagher,ENG,MID,2000-02-06,81,5,1,Chelsea,183,75,right
+Emile Smith Rowe,ENG,MID,2000-07-28,81,3,0,Arsenal,180,72,left
+Ismaïla Sarr,SN,FWD,1998-02-25,83,30,4,Watford,180,76,right
+Kalidou Koulibaly,SN,DEF,1991-06-24,86,54,1,Al-Hilal,187,88,right
+Ousmane Dembélé,FR,FWD,1994-05-15,86,37,6,Paris Saint-Germain,178,73,right
+Paul Pogba,FR,MID,1993-03-15,84,91,11,Juventus,191,84,right
+N'Golo Kanté,FR,MID,1991-03-29,84,77,2,Al-Ittihad,172,68,right
+Blaise Matuidi,FR,MID,1987-04-09,81,84,9,Retired,181,77,right
+Presnel Kimpembe,FR,DEF,1995-08-13,84,51,1,Paris Saint-Germain,180,75,left
+Laurent Blanc,FR,DEF,1965-11-19,75,97,3,Retired,192,90,right
+William Gallas,FR,DEF,1977-08-17,80,84,3,Retired,186,86,right
+Bacary Sagna,FR,DEF,1983-02-14,79,75,0,Retired,185,82,right
+Patrice Evra,FR,DEF,1981-05-15,78,112,5,Retired,178,75,left
+Thabiso Nkosi,ZA,GK,1992-08-17,76,0,0,Kaizer Chiefs,188,92,right
+Thabo Matlaba,ZA,DEF,1984-03-16,75,30,0,Retired,180,78,right
+Quinton Fortune,ZA,MID,1984-04-21,76,23,0,Retired,182,75,right
+Lucas Radebe,ZA,DEF,1969-04-12,75,70,0,Retired,188,88,right
+Tokozile Xasa,ZA,GK,1993-01-29,75,0,0,Asante Kotoko,187,91,right
+Shinji Okazaki,JP,FWD,1986-04-09,80,122,50,Huesca,178,74,right
+Yuto Nagatomo,JP,DEF,1986-09-09,78,122,2,Lecce,175,67,left
+Maya Yoshida,JP,DEF,1989-08-24,81,111,2,Schalke 04,188,85,right
+Hiroki Sakai,JP,DEF,1990-01-14,80,40,0,Urawa Reds,173,72,right
+Gaku Shibasaki,JP,MID,1994-01-06,79,20,0,Getafe,175,68,right
+Wataru Endo,JP,MID,1993-09-09,82,43,0,Stuttgart,178,70,left
+Takehiro Tomiyasu,JP,DEF,1998-11-09,81,30,0,Arsenal,190,88,right
+Ki-Jana Hoever,NL,DEF,2002-06-02,79,3,0,Liverpool,181,78,right
+Donny van de Beek,NL,MID,1997-04-18,82,21,1,Manchester United,182,75,right
+Steven Bergwijn,NL,FWD,1997-10-08,80,14,3,Ajax,185,77,left
+Myron Boadu,NL,FWD,2001-12-09,78,1,0,AS Monaco,180,73,right
+Achraf Bentaleb,NL,MID,1997-12-15,78,7,0,Schalke 04,179,74,right
+Vinícius Souza,BR,DEF,1999-02-06,81,5,0,Sheffield United,188,86,right
+Renan Lodi,BR,DEF,1998-12-21,82,3,0,Atletico Madrid,183,76,left
+Éderson Moraes,BR,GK,1995-08-10,88,15,0,Manchester City,188,92,right
+Gabriel Magalhaes,BR,DEF,1996-12-30,85,5,0,Arsenal,191,86,right
+Murillo,BR,DEF,1999-08-12,83,5,0,Nottingham Forest,195,88,right
+Douglas Luiz,BR,MID,1998-05-09,83,6,0,Aston Villa,183,78,right
+Gabriel Jesus,BR,FWD,1997-04-03,84,51,19,Arsenal,176,75,right
+Vinícius Júnior,BR,FWD,2000-07-12,91,47,14,Real Madrid,176,73,left
+Rodrygo Goes,BR,FWD,2000-01-09,88,27,6,Real Madrid,173,68,left
+Neymar Junior,BR,FWD,1992-02-05,86,133,79,Al-Hilal,175,71,left
+Karim Benzema,FR,FWD,1987-12-19,89,97,36,Al-Ittihad,185,79,left
+Griezmann Antoine,FR,FWD,1991-03-21,85,137,44,Atletico Madrid,176,72,left
+Ousmane Dembélé,FR,FWD,1994-05-15,86,37,6,Paris Saint-Germain,178,73,right
+Kylian Mbappé,FR,FWD,1998-12-20,92,87,44,Paris Saint-Germain,178,73,right
+Erling Haaland,NO,FWD,2000-07-21,91,45,33,Manchester City,194,88,left
+Sander Berge,NO,MID,1998-06-14,81,8,0,Fulham,198,88,right
+Kristoffer Ajer,NO,DEF,2000-04-17,82,1,0,Brentford,188,84,right
+Pål Richard Riise,NO,DEF,1982-03-24,80,110,1,Retired,187,86,right
+Hans Albert Riise,NO,MID,1982-01-20,81,64,12,Retired,183,80,right
+Heung-min Son,KR,FWD,1992-07-08,86,66,37,Tottenham Hotspur,183,77,left
+Ki Sung-yueng,KR,MID,1989-01-24,81,88,17,Fenerbahçe,182,75,right
+Park Ji-sung,KR,MID,1988-02-25,80,100,12,Retired,178,74,right
+Ryo Shinoda,JP,GK,1995-11-06,74,1,0,J-League,187,90,right
+Kento Hashimoto,JP,MID,1998-08-10,78,2,0,J-League,180,74,right
+Kai Havertz,DE,MID,2001-06-11,87,28,6,Arsenal,189,89,right
+Serge Gnabry,DE,FWD,1995-10-14,85,42,18,Bayern Munich,180,76,right
+Joshua Kimmich,DE,MID,1995-12-13,87,72,9,Bayern Munich,176,73,right
+Sané Leroy,DE,FWD,1996-01-11,87,31,10,Bayern Munich,182,77,left
+Dominic Szoboszlai,HU,MID,2000-10-25,84,22,6,Liverpool,188,80,right
+Ádám Szalai,HU,FWD,1987-12-09,79,75,16,Retired,191,91,right
+Tamás Kádár,HU,DEF,1987-06-01,77,47,0,Retired,188,87,right
+Pal Dardai,HU,DEF,1979-04-08,75,99,0,Retired,188,88,right
+Piotr Zieliński,PL,MID,1994-05-26,86,81,9,Napoli,183,77,right
+Robert Lewandowski,PL,FWD,1988-08-21,89,85,76,Barcelona,184,81,right
+Wojciech Szczesny,PL,GK,1990-04-18,85,66,0,Juventus,205,102,right
+Jan Bednarek,PL,DEF,1996-04-29,82,18,1,Aston Villa,187,84,right
+Kamil Glik,PL,DEF,1988-02-13,80,108,7,Retired,194,94,right
+Grzegorz Krychowiak,PL,MID,1990-01-29,80,74,2,Al-Shabab,186,84,right
+Arkadiusz Milik,PL,FWD,1994-02-28,84,71,18,Galatasaray,184,80,right
+Rafal Sonik,PL,GK,1988-09-17,77,0,0,Released,189,92,right
+Guillermo Ochoa,MX,GK,1985-07-13,76,100,0,Retired,186,88,right
+Héctor Herrera,MX,MID,1990-04-24,82,130,7,Houston Dynamo,179,74,right
+Carlos Salcedo,MX,DEF,1996-12-14,81,40,1,Tigres,187,84,right
+Jorge Sánchez,MX,DEF,1998-10-20,80,0,0,Ajax,180,76,right
+Juan Carlos Osorio,MX,MID,1991-08-02,77,1,0,Retired,182,74,right
+Oribe Peralta,MX,FWD,1984-09-01,78,113,36,Retired,178,74,right
+Rafa Márquez,MX,DEF,1979-02-13,80,147,5,Retired,183,82,right
+Paul Aguilar,MX,DEF,1986-03-09,79,32,1,Retired,184,82,right
+Carlos Vela,MX,FWD,1989-12-01,82,66,11,Los Angeles FC,175,70,left
+Hirving Lozano,MX,FWD,1995-07-30,84,83,18,Napoli,173,65,left
+Raúl Jiménez,MX,FWD,1991-05-05,83,96,27,Benfica,183,82,right

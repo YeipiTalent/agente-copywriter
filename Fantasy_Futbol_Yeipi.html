@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantasy Fútbol de Yeipi - Mundial 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --verde-neon: #00e05a;
+            --verde-hover: #00a844;
+            --oro: #f5c518;
+            --negro: #060c0e;
+            --azul-info: #00b4ff;
+            --purpura: #a78bfa;
+            --rojo: #ff6b6b;
+            --plata: #c0c0c0;
+            --bronce: #cd7f32;
+            --gris-oscuro: #0d1a1d;
+            --border: #1a2328;
+            --text: #ffffff;
+            --text-muted: #99999f;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--negro);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* UTILIDADES */
+        h1, h2, h3 {
+            font-family: 'Bebas Neue', sans-serif;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--verde-neon), var(--verde-hover));
+            color: var(--negro);
+            border: none;
+            padding: 12px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(0, 224, 90, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 12px 32px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--verde-neon);
+            color: var(--verde-neon);
+        }
+
+        .card {
+            background: var(--gris-oscuro);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            transition: all 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            border-color: var(--verde-neon);
+            box-shadow: 0 8px 24px rgba(0, 224, 90, 0.1);
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(0, 224, 90, 0.1);
+            border: 1px solid rgba(0, 224, 90, 0.4);
+            color: var(--verde-neon);
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        /* HEADER/NAVEGACIÓN */
+        header {
+            background: rgba(6, 12, 14, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            padding: 16px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 64px;
+        }
+
+        .logo {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--verde-neon);
+            letter-spacing: 2px;
+        }
+
+        .logo-sub {
+            font-size: 12px;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+        }
+
+        nav {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 14px;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--verde-neon);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(135deg, rgba(0, 224, 90, 0.1) 0%, rgba(13, 26, 29, 1) 100%);
+            border-bottom: 1px solid var(--border);
+            padding: 80px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(0, 224, 90, 0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            margin-bottom: 16px;
+            color: var(--verde-neon);
+            animation: fadeInDown 0.6s ease;
+            text-shadow: 0 0 30px rgba(0, 224, 90, 0.2);
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeInUp 0.6s ease 0.2s backwards;
+            line-height: 1.8;
+        }
+
+        .hero .btn-primary {
+            animation: fadeInUp 0.6s ease 0.4s backwards;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* FEATURES GRID */
+        .features {
+            padding: 80px 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 60px;
+        }
+
+        .feature-card {
+            background: var(--gris-oscuro);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 32px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .feature-card:hover {
+            border-color: var(--verde-neon);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(0, 224, 90, 0.15);
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+
+        .feature-card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+            color: var(--verde-neon);
+        }
+
+        .feature-card p {
+            color: var(--text-muted);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* DASHBOARD */
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 24px;
+            padding: 40px 0;
+        }
+
+        .dashboard-main {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .stat-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .stat-card {
+            background: var(--gris-oscuro);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 36px;
+            color: var(--verde-neon);
+            margin: 8px 0;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* LEADERBOARD */
+        .leaderboard {
+            background: var(--gris-oscuro);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 40px 0;
+        }
+
+        .leaderboard h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .leaderboard-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+            transition: all 0.3s;
+        }
+
+        .leaderboard-item:last-child {
+            border-bottom: none;
+        }
+
+        .leaderboard-item:hover {
+            background: rgba(0, 224, 90, 0.05);
+            padding-left: 8px;
+            padding-right: 8px;
+            border-radius: 8px;
+        }
+
+        .rank {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 20px;
+            font-weight: bold;
+            width: 40px;
+            text-align: center;
+        }
+
+        .rank-1 { color: var(--oro); }
+        .rank-2 { color: var(--plata); }
+        .rank-3 { color: var(--bronce); }
+        .rank-default { color: var(--verde-neon); }
+
+        .medal {
+            font-size: 24px;
+            margin-right: 8px;
+        }
+
+        .player-info {
+            flex: 1;
+            margin-left: 16px;
+        }
+
+        .player-name {
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        .player-score {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 18px;
+            color: var(--verde-neon);
+            margin-left: auto;
+            margin-right: 16px;
+        }
+
+        /* FORM STYLES */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            font-size: 14px;
+            color: var(--text);
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px 16px;
+            background: var(--gris-oscuro);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: var(--verde-neon);
+            box-shadow: 0 0 12px rgba(0, 224, 90, 0.2);
+        }
+
+        /* TEAMS GRID */
+        .teams-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+            gap: 16px;
+            padding: 40px 0;
+        }
+
+        .team-card {
+            background: var(--gris-oscuro);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .team-card:hover {
+            border-color: var(--verde-neon);
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0, 224, 90, 0.15);
+        }
+
+        .team-card.selected {
+            border-color: var(--verde-neon);
+            background: rgba(0, 224, 90, 0.1);
+        }
+
+        .team-flag {
+            font-size: 36px;
+            margin-bottom: 8px;
+        }
+
+        .team-name {
+            font-weight: 600;
+            font-size: 12px;
+            color: var(--text);
+        }
+
+        .team-count {
+            font-size: 11px;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+
+        /* PLAYERS LIST */
+        .players-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .player-card {
+            background: var(--gris-oscuro);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 12px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .player-card:hover {
+            border-color: var(--verde-neon);
+            box-shadow: 0 0 15px rgba(0, 224, 90, 0.2);
+        }
+
+        .player-card.selected {
+            background: rgba(0, 224, 90, 0.15);
+            border-color: var(--verde-neon);
+        }
+
+        .player-pos {
+            display: inline-block;
+            background: rgba(0, 224, 90, 0.2);
+            color: var(--verde-neon);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 10px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .player-price {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 14px;
+            color: var(--oro);
+            font-weight: bold;
+        }
+
+        .player-form {
+            font-size: 11px;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+
+        /* NEWS GRID */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 40px 0;
+        }
+
+        .news-card {
+            background: var(--gris-oscuro);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .news-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--verde-neon);
+        }
+
+        .news-header {
+            padding: 16px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .news-type {
+            display: inline-block;
+            background: rgba(0, 224, 90, 0.2);
+            color: var(--verde-neon);
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 10px;
+            font-weight: 600;
+        }
+
+        .news-date {
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        .news-body {
+            padding: 16px;
+        }
+
+        .news-title {
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 8px;
+        }
+
+        .news-desc {
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        /* SECTION */
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        section h2 {
+            font-size: 42px;
+            margin-bottom: 40px;
+            color: var(--verde-neon);
+        }
+
+        /* FOOTER */
+        footer {
+            background: rgba(6, 12, 14, 0.5);
+            border-top: 1px solid var(--border);
+            padding: 40px 0;
+            text-align: center;
+            color: var(--text-muted);
+        }
+
+        /* RESPONSIVO */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 16px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                gap: 16px;
+                font-size: 12px;
+            }
+
+            section h2 {
+                font-size: 32px;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ANIMACIONES */
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 10px rgba(0, 224, 90, 0.3); }
+            50% { box-shadow: 0 0 20px rgba(0, 224, 90, 0.6); }
+        }
+
+        .btn-primary {
+            animation: glow 3s ease-in-out infinite;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        .visible {
+            display: block !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    ⚽ FANTASY FÚTBOL
+                    <div class="logo-sub">Mundial 2026</div>
+                </div>
+                <nav>
+                    <a href="#home" class="nav-link active" onclick="showSection('home')">Inicio</a>
+                    <a href="#dashboard" class="nav-link" onclick="showSection('dashboard')">Dashboard</a>
+                    <a href="#builder" class="nav-link" onclick="showSection('builder')">Equipo</a>
+                    <a href="#leaderboard" class="nav-link" onclick="showSection('leaderboard')">Ranking</a>
+                    <a href="#news" class="nav-link" onclick="showSection('news')">Noticias</a>
+                    <a href="#rules" class="nav-link" onclick="showSection('rules')">Reglas</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- HOME / LANDING -->
+    <section id="home" class="visible">
+        <div class="hero">
+            <div class="container">
+                <h1>Elige 11 Cracks del Mundial 2026</h1>
+                <p>Acumula puntos basado en el desempeño de los jugadores. Sé el campeón de tus amigos compilando la mejor alineación. Compite en tu liga privada con $100M de presupuesto y realiza cambios estratégicos para maximizar puntos.</p>
+                <button class="btn-primary" onclick="showSection('dashboard')">EMPEZAR A JUGAR</button>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">⚽</div>
+                    <h3>Elige 15 Jugadores</h3>
+                    <p>Selecciona 15 futbolistas (11 en cancha + 4 cambios) de las 48 selecciones nacionales del Mundial 2026 con presupuesto de $100M.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Puntos en Vivo</h3>
+                    <p>Goles, asistencias, paradas, tarjetas — cada acción suma. Actualización en tiempo real durante los partidos.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <h3>Cambios Estratégicos</h3>
+                    <p>1 cambio libre por jornada en grupos. Cambios adicionales con penalización. En eliminación, solo cambios por lesiones.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Ligas Privadas</h3>
+                    <p>Crea ligas con amigos o únete a ligas públicas. Comparte tu código de invitación.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <h3>Bonus MVP</h3>
+                    <p>El jugador designado MVP del partido gana +10 pts adicionales. Identificado automáticamente tras cada jornada.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👑</div>
+                    <h3>Sé el Campeón</h3>
+                    <p>32 jornadas de competencia. Medallas de oro, plata y bronce para los mejores estrategas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="hidden">
+        <div class="container">
+            <h2>Mi Dashboard</h2>
+
+            <div class="stat-row">
+                <div class="stat-card">
+                    <div class="stat-label">Tu Posición</div>
+                    <div class="stat-value">🥇 #1</div>
+                    <div class="stat-label">389 PUNTOS</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Presupuesto Usado</div>
+                    <div class="stat-value">$87.2M</div>
+                    <div class="stat-label">Disponible: $12.8M</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Cambios Esta Jornada</div>
+                    <div class="stat-value">0/1</div>
+                    <div class="stat-label">Cambio libre disponible</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Próxima Jornada</div>
+                    <div class="stat-value">4</div>
+                    <div class="stat-label">Fase Grupos (8 total)</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 style="margin-bottom: 20px; color: var(--verde-neon);">Próximos Partidos</h3>
+                <div class="stat-row">
+                    <div class="card">
+                        <div style="text-align: center;">
+                            <div style="font-size: 24px; margin: 8px;">🇦🇷 vs 🇸🇪</div>
+                            <div style="color: var(--text-muted); font-size: 12px; margin-bottom: 8px;">Argentina vs Suecia</div>
+                            <div style="color: var(--verde-neon); font-weight: 600;">Jun 14 · 19:00 CDT</div>
+                            <div style="font-size: 12px; color: var(--text-muted); margin-top: 8px;">12 jugadores en tu equipo</div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div style="text-align: center;">
+                            <div style="font-size: 24px; margin: 8px;">🇲🇽 vs 🇯🇵</div>
+                            <div style="color: var(--text-muted); font-size: 12px; margin-bottom: 8px;">México vs Japón</div>
+                            <div style="color: var(--verde-neon); font-weight: 600;">Jun 14 · 22:00 CDT</div>
+                            <div style="font-size: 12px; color: var(--text-muted); margin-top: 8px;">8 jugadores en tu equipo</div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div style="text-align: center;">
+                            <div style="font-size: 24px; margin: 8px;">🇨🇦 vs 🇺🇾</div>
+                            <div style="color: var(--text-muted); font-size: 12px; margin-bottom: 8px;">Canadá vs Uruguay</div>
+                            <div style="color: var(--verde-neon); font-weight: 600;">Jun 15 · 01:00 CDT</div>
+                            <div style="font-size: 12px; color: var(--text-muted); margin-top: 8px;">6 jugadores en tu equipo</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn-primary" style="margin-top: 20px;" onclick="showSection('builder')">⚽ EDITAR MI EQUIPO</button>
+        </div>
+    </section>
+
+    <!-- TEAM BUILDER -->
+    <section id="builder" class="hidden">
+        <div class="container">
+            <h2>Armar Mi Equipo</h2>
+
+            <div class="card" style="margin-bottom: 30px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                    <div>
+                        <span class="badge">11/11 Jugadores</span>
+                        <div style="margin-top: 8px; color: var(--text-muted); font-size: 14px;">Presupuesto: <span style="color: var(--verde-neon); font-weight: 600;">$87.2M usado / $100M total</span></div>
+                    </div>
+                </div>
+                <div style="background: rgba(0, 224, 90, 0.1); border: 1px solid rgba(0, 224, 90, 0.3); border-radius: 8px; padding: 12px; margin-top: 12px; font-size: 13px;">
+                    <strong style="color: var(--verde-neon);">📊 Sistema de Cambios (Modelo UEFA):</strong><br>
+                    ✅ Cambios libres esta jornada: 1/1<br>
+                    ⚠️ Cambios adicionales: -$4M penalización por cambio<br>
+                    🔒 Fase Actual: Grupos (Jornada 4 de 8)
+                </div>
+
+                <div style="background: rgba(245, 197, 24, 0.1); border: 1px solid rgba(245, 197, 24, 0.3); border-radius: 8px; padding: 12px; margin-top: 12px; font-size: 13px;">
+                    <strong style="color: var(--oro);">👑 Sistema de Capitán:</strong><br>
+                    ⭐ Elige 1 capitán por jornada entre tus 11 jugadores en cancha<br>
+                    💰 El capitán acumula el DOBLE de puntos que los demás jugadores<br>
+                    🔄 Puedes cambiar de capitán cada jornada
+                </div>
+            </div>
+
+            <h3 style="margin: 30px 0 20px; color: var(--verde-neon);">Selecciona una Selección</h3>
+            <div class="teams-grid">
+                <div class="team-card selected" onclick="this.classList.toggle('selected')">
+                    <div class="team-flag">🇦🇷</div>
+                    <div class="team-name">ARGENTINA</div>
+                    <div class="team-count">3/3 jugadores</div>
+                </div>
+                <div class="team-card" onclick="this.classList.toggle('selected')">
+                    <div class="team-flag">🇫🇷</div>
+                    <div class="team-name">FRANCIA</div>
+                    <div class="team-count">2/3 jugadores</div>
+                </div>
+                <div class="team-card" onclick="this.classList.toggle('selected')">
+                    <div class="team-flag">🇪🇸</div>
+                    <div class="team-name">ESPAÑA</div>
+                    <div class="team-count">2/3 jugadores</div>
+                </div>
+                <div class="team-card" onclick="this.classList.toggle('selected')">
+                    <div class="team-flag">🇩🇪</div>
+                    <div class="team-name">ALEMANIA</div>
+                    <div class="team-count">2/3 jugadores</div>
+                </div>
+                <div class="team-card" onclick="this.classList.toggle('selected')">
+                    <div class="team-flag">🇮🇹</div>
+                    <div class="team-name">ITALIA</div>
+                    <div class="team-count">2/3 jugadores</div>
+                </div>
+                <div class="team-card" onclick="this.classList.toggle('selected')">
+                    <div class="team-flag">🇲🇽</div>
+                    <div class="team-name">MÉXICO</div>
+                    <div class="team-count">0/3 jugadores</div>
+                </div>
+            </div>
+
+            <h3 style="margin: 30px 0 20px; color: var(--verde-neon);">Jugadores Disponibles - ARGENTINA</h3>
+            <div class="players-list">
+                <div class="player-card selected" onclick="this.classList.toggle('selected')">
+                    <span class="player-pos">DEL</span>
+                    <div class="player-name">Messi, L.</div>
+                    <div class="player-price">$12.0M</div>
+                    <div class="player-form">Form: 89 | Top Scorer</div>
+                </div>
+                <div class="player-card" onclick="this.classList.toggle('selected')">
+                    <span class="player-pos">DEL</span>
+                    <div class="player-name">Álvarez, J.</div>
+                    <div class="player-price">$9.5M</div>
+                    <div class="player-form">Form: 78 | Rising Star</div>
+                </div>
+                <div class="player-card selected" onclick="this.classList.toggle('selected')">
+                    <span class="player-pos">MED</span>
+                    <div class="player-name">De Paul, Á.</div>
+                    <div class="player-price">$7.2M</div>
+                    <div class="player-form">Form: 82 | Playmaker</div>
+                </div>
+                <div class="player-card selected" onclick="this.classList.toggle('selected')">
+                    <span class="player-pos">DEF</span>
+                    <div class="player-name">Otamendi, N.</div>
+                    <div class="player-price">$5.5M</div>
+                    <div class="player-form">Form: 75 | Solid</div>
+                </div>
+                <div class="player-card" onclick="this.classList.toggle('selected')">
+                    <span class="player-pos">MED</span>
+                    <div class="player-name">Mac Allister</div>
+                    <div class="player-price">$6.8M</div>
+                    <div class="player-form">Form: 81 | Consistent</div>
+                </div>
+                <div class="player-card" onclick="this.classList.toggle('selected')">
+                    <span class="player-pos">DEF</span>
+                    <div class="player-name">Montiel, G.</div>
+                    <div class="player-price">$4.2M</div>
+                    <div class="player-form">Form: 72 | Reliable</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEADERBOARD -->
+    <section id="leaderboard" class="hidden">
+        <div class="container">
+            <h2>Ranking de Campeones</h2>
+
+            <div class="leaderboard">
+                <div class="leaderboard-item">
+                    <div class="rank rank-1">👑</div>
+                    <div class="rank rank-1" style="margin-right: 8px;">#1</div>
+                    <div class="player-info">
+                        <div class="player-name">Tu Equipo</div>
+                        <div style="font-size: 12px; color: var(--text-muted);">Nacional Fantasy Masters</div>
+                    </div>
+                    <div class="player-score">389 pts</div>
+                    <div style="color: var(--verde-neon); font-weight: 600;">↑ 2</div>
+                </div>
+
+                <div class="leaderboard-item">
+                    <div class="rank rank-2">🥈</div>
+                    <div class="rank rank-2" style="margin-right: 8px;">#2</div>
+                    <div class="player-info">
+                        <div class="player-name">Carlos Gaming</div>
+                        <div style="font-size: 12px; color: var(--text-muted);">Liga de Amigos</div>
+                    </div>
+                    <div class="player-score">381 pts</div>
+                    <div style="color: var(--rojo); font-weight: 600;">↓ 1</div>
+                </div>
+
+                <div class="leaderboard-item">
+                    <div class="rank rank-3">🥉</div>
+                    <div class="rank rank-3" style="margin-right: 8px;">#3</div>
+                    <div class="player-info">
+                        <div class="player-name">Miguel Fantasy</div>
+                        <div style="font-size: 12px; color: var(--text-muted);">Liga Profes</div>
+                    </div>
+                    <div class="player-score">375 pts</div>
+                    <div style="color: var(--text-muted); font-weight: 600;">→</div>
+                </div>
+
+                <div class="leaderboard-item">
+                    <div class="rank rank-default">#4</div>
+                    <div class="player-info">
+                        <div class="player-name">Andrea Rojas</div>
+                        <div style="font-size: 12px; color: var(--text-muted);">Liga Profes</div>
+                    </div>
+                    <div class="player-score">368 pts</div>
+                    <div style="color: var(--verde-neon); font-weight: 600;">↑ 3</div>
+                </div>
+
+                <div class="leaderboard-item">
+                    <div class="rank rank-default">#5</div>
+                    <div class="player-info">
+                        <div class="player-name">Lucas Training</div>
+                        <div style="font-size: 12px; color: var(--text-muted);">Liga de Amigos</div>
+                    </div>
+                    <div class="player-score">361 pts</div>
+                    <div style="color: var(--text-muted); font-weight: 600;">→</div>
+                </div>
+
+                <div class="leaderboard-item">
+                    <div class="rank rank-default">#6</div>
+                    <div class="player-info">
+                        <div class="player-name">Fernanda Pro</div>
+                        <div style="font-size: 12px; color: var(--text-muted);">Nacional Fantasy Masters</div>
+                    </div>
+                    <div class="player-score">355 pts</div>
+                    <div style="color: var(--rojo); font-weight: 600;">↓ 2</div>
+                </div>
+
+                <div class="leaderboard-item">
+                    <div class="rank rank-default">#7</div>
+                    <div class="player-info">
+                        <div class="player-name">Diego Estrategia</div>
+                        <div style="font-size: 12px; color: var(--text-muted);">Liga Profes</div>
+                    </div>
+                    <div class="player-score">349 pts</div>
+                    <div style="color: var(--verde-neon); font-weight: 600;">↑ 1</div>
+                </div>
+
+                <div class="leaderboard-item">
+                    <div class="rank rank-default">#8</div>
+                    <div class="player-info">
+                        <div class="player-name">Patricia Fantasy</div>
+                        <div style="font-size: 12px; color: var(--text-muted);">Liga de Amigos</div>
+                    </div>
+                    <div class="player-score">342 pts</div>
+                    <div style="color: var(--text-muted); font-weight: 600;">→</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWS -->
+    <section id="news" class="hidden">
+        <div class="container">
+            <h2>📰 Novedades del Mundial</h2>
+
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-header">
+                        <span class="news-type">🚑 LESIÓN</span>
+                        <span class="news-date">Hace 2 horas</span>
+                    </div>
+                    <div class="news-body">
+                        <div class="news-title">De Paul fuera del partido</div>
+                        <div class="news-desc">Ángel De Paul sufrió una lesión muscular en el entrenamiento. Baja confirmada para la próxima jornada.</div>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-header">
+                        <span class="news-type">📋 ALINEACIÓN</span>
+                        <span class="news-date">Hace 4 horas</span>
+                    </div>
+                    <div class="news-body">
+                        <div class="news-title">Alineación: Argentina vs Suecia</div>
+                        <div class="news-desc">Messi en la cancha. Álvarez de suplente. Cambios en defensa con Acuña titular.</div>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-header">
+                        <span class="news-type">⭐ DESTACADO</span>
+                        <span class="news-date">Hace 6 horas</span>
+                    </div>
+                    <div class="news-body">
+                        <div class="news-title">Messi anota hat-trick</div>
+                        <div class="news-desc">Lionel Messi marcó 3 goles en la victoria de Argentina 5-2. 12 puntos para tu equipo.</div>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-header">
+                        <span class="news-type">📋 ALINEACIÓN</span>
+                        <span class="news-date">Hace 8 horas</span>
+                    </div>
+                    <div class="news-body">
+                        <div class="news-title">Confirmada alineación México</div>
+                        <div class="news-desc">Hirving Lozano titular. Raúl Jiménez en la cancha desde el inicio contra Japón.</div>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-header">
+                        <span class="news-type">🚑 LESIÓN</span>
+                        <span class="news-date">Hace 12 horas</span>
+                    </div>
+                    <div class="news-body">
+                        <div class="news-title">Rodrygo Out por golpe</div>
+                        <div class="news-desc">Rodrygo Goes se perderá el próximo partido tras golpe en el tobillo. Buscará recuperarse.</div>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-header">
+                        <span class="news-type">⭐ DESTACADO</span>
+                        <span class="news-date">Hace 1 día</span>
+                    </div>
+                    <div class="news-body">
+                        <div class="news-title">Resumen Jornada 3</div>
+                        <div class="news-desc">Goles espectaculares, cambios en el ranking y sorpresas en los resultados. Revisa tu equipo.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RULES -->
+    <section id="rules" class="hidden">
+        <div class="container">
+            <h2>📋 Reglas del Juego</h2>
+
+            <div class="card" style="margin-bottom: 30px;">
+                <h3 style="color: var(--verde-neon); margin-bottom: 16px;">Sistema de Puntuación por Desempeño</h3>
+                <p style="color: var(--text-muted); margin-bottom: 16px; font-size: 13px;">Los puntos se acumulan basados en el desempeño real de cada jugador durante los partidos. Cuanto mejor juegue tu equipo, más puntos acumularás.</p>
+
+                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 16px;">
+                    <div>
+                        <div style="font-weight: 600; color: var(--verde-neon); margin-bottom: 12px; font-size: 12px;">ACCIONES POSITIVAS</div>
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(0, 224, 90, 0.1); border-radius: 8px; margin-bottom: 8px;">
+                            <span>Gol</span>
+                            <span style="color: var(--verde-neon); font-weight: 600;">+5 pts</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(0, 224, 90, 0.1); border-radius: 8px; margin-bottom: 8px;">
+                            <span>Asistencia</span>
+                            <span style="color: var(--verde-neon); font-weight: 600;">+3 pts</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(0, 224, 90, 0.1); border-radius: 8px; margin-bottom: 8px;">
+                            <span>Clean Sheet (Sin Goles Recibidos)</span>
+                            <span style="color: var(--verde-neon); font-weight: 600;">+4 pts</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(0, 224, 90, 0.1); border-radius: 8px; margin-bottom: 8px;">
+                            <span>Parada (Portero)</span>
+                            <span style="color: var(--verde-neon); font-weight: 600;">+1 pt</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(245, 197, 24, 0.15); border-radius: 8px; margin-bottom: 8px;">
+                            <span>🌟 MVP del Partido</span>
+                            <span style="color: var(--oro); font-weight: 600;">+10 pts</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(245, 197, 24, 0.15); border-radius: 8px; margin-bottom: 8px;">
+                            <span>👑 Capitán (Doble puntos)</span>
+                            <span style="color: var(--oro); font-weight: 600;">x2 puntos</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div style="font-weight: 600; color: var(--rojo); margin-bottom: 12px; font-size: 12px;">ACCIONES NEGATIVAS</div>
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(255, 107, 107, 0.1); border-radius: 8px; margin-bottom: 8px;">
+                            <span>Gol en Contra</span>
+                            <span style="color: var(--rojo); font-weight: 600;">-1 pt</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(255, 107, 107, 0.1); border-radius: 8px; margin-bottom: 8px;">
+                            <span>Tarjeta Amarilla</span>
+                            <span style="color: var(--rojo); font-weight: 600;">-1 pt</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(255, 107, 107, 0.1); border-radius: 8px; margin-bottom: 8px;">
+                            <span>Tarjeta Roja (Expulsión)</span>
+                            <span style="color: var(--rojo); font-weight: 600;">-5 pts</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(255, 107, 107, 0.1); border-radius: 8px; margin-bottom: 8px;">
+                            <span>Lesión Confirmada</span>
+                            <span style="color: var(--rojo); font-weight: 600;">Sustitución</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(255, 107, 107, 0.15); border-radius: 8px;">
+                            <span>Suspensión (Acumulación)</span>
+                            <span style="color: var(--rojo); font-weight: 600;">Baja</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-bottom: 30px;">
+                <h3 style="color: var(--verde-neon); margin-bottom: 16px;">Fases del Torneo</h3>
+                <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 16px;">
+                    <div style="display: flex; align-items: center; gap: 16px; padding: 12px; background: rgba(0, 224, 90, 0.05); border-radius: 8px;">
+                        <span style="background: var(--verde-neon); color: var(--negro); width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">1</span>
+                        <div>
+                            <div style="font-weight: 600;">Fase de Grupos (Jornadas 1-8)</div>
+                            <div style="font-size: 12px; color: var(--text-muted);">8 grupos de 6 equipos. Todos juegan entre sí.</div>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 16px; padding: 12px; background: rgba(0, 224, 90, 0.05); border-radius: 8px;">
+                        <span style="background: var(--verde-neon); color: var(--negro); width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">2</span>
+                        <div>
+                            <div style="font-weight: 600;">Eliminatorias (Jornadas 9-16)</div>
+                            <div style="font-size: 12px; color: var(--text-muted);">R32 → R16 → Cuartos → Semis hasta la Final</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 style="color: var(--verde-neon); margin-bottom: 16px;">Sistema de Cambios (Modelo UEFA)</h3>
+                <div style="background: rgba(0, 224, 90, 0.05); border: 1px solid rgba(0, 224, 90, 0.2); border-radius: 8px; padding: 16px; margin-bottom: 20px;">
+                    <strong style="color: var(--verde-neon); display: block; margin-bottom: 12px;">🎯 Fase de Grupos (Jornadas 1-8)</strong>
+                    <ul style="list-style: none; margin: 0; font-size: 13px;">
+                        <li style="padding: 6px 0;">✅ 1 cambio LIBRE por jornada</li>
+                        <li style="padding: 6px 0;">💰 Cambios adicionales: -$4M penalización cada uno</li>
+                        <li style="padding: 6px 0;">🎪 Free Hit: 1x cambiar equipo completo por fase</li>
+                        <li style="padding: 6px 0;">🏦 4 jugadores en banca (máx 2 del mismo equipo)</li>
+                    </ul>
+                </div>
+                <div style="background: rgba(255, 107, 107, 0.05); border: 1px solid rgba(255, 107, 107, 0.2); border-radius: 8px; padding: 16px;">
+                    <strong style="color: var(--rojo); display: block; margin-bottom: 12px;">⚡ Fase Eliminación (R32-Final)</strong>
+                    <ul style="list-style: none; margin: 0; font-size: 13px;">
+                        <li style="padding: 6px 0;">🔒 Cambios solo por LESIONES o SUSPENSIONES</li>
+                        <li style="padding: 6px 0;">✅ Cambios de emergencia son GRATIS</li>
+                        <li style="padding: 6px 0;">📊 Presupuesto se mantiene del acumulado</li>
+                        <li style="padding: 6px 0;">🚫 No hay Free Hit ni Wildcard disponibles</li>
+                    </ul>
+                </div>
+                <h3 style="color: var(--verde-neon); margin: 20px 0 16px;">Información General</h3>
+                <ul style="list-style: none; margin-top: 16px;">
+                    <li style="padding: 8px 0; border-bottom: 1px solid var(--border); color: var(--text-muted);">✅ Presupuesto: $100M para armar tu equipo inicial desde la Jornada 1</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid var(--border); color: var(--text-muted);">⚽ Equipo: 15 jugadores totales (11 en cancha + 4 cambios por partido)</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid var(--border); color: var(--text-muted);">👑 Capitán: Elige 1 por jornada entre tus 11 jugadores en cancha. Acumula DOBLE puntos</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid var(--border); color: var(--text-muted);">✅ Acumula puntos basados en el desempeño real de tus jugadores durante los partidos</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid var(--border); color: var(--text-muted);">⭐ Bonus MVP: +10 pts extra para el jugador elegido MVP de cada partido</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid var(--border); color: var(--text-muted);">✅ Los puntos se actualizan automáticamente en tiempo real tras finalizar cada partido</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid var(--border); color: var(--text-muted);">✅ Cambios permitidos según fase del torneo (grupos vs eliminación)</li>
+                    <li style="padding: 8px 0; color: var(--text-muted);">✅ Lesiones y suspensiones confirmadas horas antes del partido</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container" style="padding: 40px 0;">
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-bottom: 40px; text-align: left;">
+                <div>
+                    <div style="color: var(--verde-neon); font-weight: 600; margin-bottom: 12px;">FANTASY FÚTBOL</div>
+                    <div style="font-size: 12px; line-height: 1.8;">Juega Fantasy Fútbol de Yeipi durante el Mundial 2026. Crea tu equipo, compite con amigos y gana premios.</div>
+                </div>
+                <div>
+                    <div style="color: var(--verde-neon); font-weight: 600; margin-bottom: 12px;">ENLACES RÁPIDOS</div>
+                    <div style="font-size: 12px; line-height: 1.8;">
+                        <a href="#" style="color: var(--text-muted); text-decoration: none;">Reglas</a><br>
+                        <a href="#" style="color: var(--text-muted); text-decoration: none;">Privacidad</a><br>
+                        <a href="#" style="color: var(--text-muted); text-decoration: none;">Términos</a>
+                    </div>
+                </div>
+                <div>
+                    <div style="color: var(--verde-neon); font-weight: 600; margin-bottom: 12px;">CONTACTO</div>
+                    <div style="font-size: 12px; line-height: 1.8;">
+                        📧 info@yeipi.com<br>
+                        🔗 twitter.com/yeipi<br>
+                        📱 instagram.com/yeipi
+                    </div>
+                </div>
+            </div>
+            <div style="border-top: 1px solid var(--border); padding-top: 20px; text-align: center; font-size: 12px;">
+                © 2026 Fantasy Fútbol de Yeipi · Todos los derechos reservados · Construido con ❤️
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showSection(sectionId) {
+            // Ocultar todas las secciones
+            document.querySelectorAll('section').forEach(section => {
+                section.classList.add('hidden');
+                section.classList.remove('visible');
+            });
+
+            // Mostrar la sección seleccionada
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.classList.remove('hidden');
+                section.classList.add('visible');
+            }
+
+            // Actualizar nav activa
+            document.querySelectorAll('nav a').forEach(link => {
+                link.classList.remove('active');
+            });
+            event.target.classList.add('active');
+
+            // Scroll al top
+            window.scrollTo(0, 0);
+        }
+
+        // Event listeners para navegación
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const sectionId = this.getAttribute('href').substring(1);
+                showSection(sectionId);
+                this.classList.add('active');
+            });
+        });
+
+        // Inicializar con la sección home visible
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('nav a').forEach(link => {
+                link.classList.remove('active');
+            });
+            document.querySelector('nav a[href="#home"]').classList.add('active');
+        });
+    </script>
+</body>
+</html>
